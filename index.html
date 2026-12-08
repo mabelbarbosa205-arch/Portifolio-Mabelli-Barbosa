@@ -1,339 +1,253 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Portfólio | Mabelli Barbosa</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f8f7fb;
-            color: #292438;
-        }
-
-        header {
-            background: #211b35;
-            color: white;
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        header h2 {
-            color: #d6a8ff;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-            font-size: 14px;
-        }
-
-        nav a:hover {
-            color: #d6a8ff;
-        }
-
-        .inicio {
-            min-height: 85vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 60px 10%;
-            background: linear-gradient(120deg, #211b35, #51406d);
-            color: white;
-        }
-
-        .inicio-conteudo {
-            max-width: 750px;
-            text-align: center;
-        }
-
-        .inicio h1 {
-            font-size: 48px;
-            margin-bottom: 15px;
-        }
-
-        .inicio h1 span {
-            color: #d6a8ff;
-        }
-
-        .inicio p {
-            font-size: 18px;
-            line-height: 1.7;
-            margin-bottom: 25px;
-        }
-
-        .botao {
-            display: inline-block;
-            padding: 13px 25px;
-            background: #d6a8ff;
-            color: #211b35;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 70px 10%;
-        }
-
-        .titulo {
-            text-align: center;
-            font-size: 30px;
-            margin-bottom: 35px;
-            color: #51406d;
-        }
-
-        .sobre p {
-            max-width: 850px;
-            margin: auto;
-            text-align: center;
-            line-height: 1.9;
-            font-size: 17px;
-        }
-
-        .cartoes {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            background: white;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px #00000010;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-        }
-
-        .card h3 {
-            color: #76549b;
-            margin-bottom: 12px;
-        }
-
-        .card p {
-            line-height: 1.6;
-            color: #625d6b;
-        }
-
-        .projetos {
-            background: #eee9f5;
-        }
-
-        .contato {
-            text-align: center;
-        }
-
-        .contato p {
-            margin-bottom: 20px;
-            line-height: 1.8;
-        }
-
-        footer {
-            background: #211b35;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                justify-content: center;
-                gap: 15px;
-            }
-
-            nav {
-                text-align: center;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 7px;
-            }
-
-            .inicio h1 {
-                font-size: 34px;
-            }
-
-            section {
-                padding: 50px 7%;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <h2>Mabelli Barbosa</h2>
+    <!-- CABEÇALHO -->
+    <header>
+        <h2>Mabelli Barbosa</h2>
 
-    <nav>
-        <a href="#inicio">Início</a>
-        <a href="#sobre">Sobre mim</a>
-        <a href="#formacao">Formação</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#contato">Contato</a>
-    </nav>
-</header>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#formacao">Formação</a>
+            <a href="#experiencias">Experiências</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
 
-<!-- INÍCIO -->
-<section class="inicio" id="inicio">
-    <div class="inicio-conteudo">
-        <h1>Olá, eu sou <span>Mabelli Barbosa!</span></h1>
+    <!-- INÍCIO -->
+    <section class="inicio" id="inicio">
+
+        <div class="inicio-conteudo">
+
+            <img src="foto.png"
+                 alt="Foto de Mabelli Barbosa"
+                 class="foto-perfil">
+
+            <h1>Olá, eu sou <span>Mabelli Barbosa!</span></h1>
+
+            <p>
+                Estudante do Ensino Médio Técnico Integrado,
+                participante de projetos acadêmicos e apaixonada
+                por aprendizagem, conhecimento e desenvolvimento pessoal.
+            </p>
+
+            <a href="#sobre" class="botao">
+                Conheça meu trabalho
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section class="sobre" id="sobre">
+
+        <h2 class="titulo">Sobre mim</h2>
 
         <p>
-            Estudante do Ensino Médio Técnico Integrado,
-            participante de projetos acadêmicos e apaixonada
-            por aprendizagem, conhecimento e desenvolvimento pessoal.
+            Meu nome é Mabelli Barbosa, sou estudante do Ensino Médio
+            Técnico Integrado. Busco desenvolver meus conhecimentos,
+            adquirir novas experiências e construir uma trajetória
+            acadêmica e profissional. Atualmente, faço parte do projeto
+            PIBIC-EM da Universidade Federal do Recôncavo da Bahia (UFRB)
+            e participo do projeto Juventude-dev.
+            Acredito que a educação, a pesquisa e a dedicação são
+            fundamentais para construir novas oportunidades.
         </p>
 
-        <a href="#sobre" class="botao">Conheça meu trabalho</a>
-    </div>
-</section>
+    </section>
 
-<!-- SOBRE MIM -->
-<section class="sobre" id="sobre">
-    <h2 class="titulo">Sobre mim</h2>
+    <!-- FORMAÇÃO -->
+    <section id="formacao">
 
-    <p>
-        Meu nome é Mabelli Barbosa, sou estudante do Ensino Médio
-        Técnico Integrado. Busco desenvolver meus conhecimentos,
-        adquirir novas experiências e construir uma trajetória
-        acadêmica e profissional. Atualmente, faço parte do projeto
-        PIBIC-EM da Universidade Federal do Recôncavo da Bahia (UFRB)
-        e participo do projeto Juventude-dev.
-        Acredito que a educação, a pesquisa e a dedicação são
-        fundamentais para construir novas oportunidades.
-    </p>
-</section>
+        <h2 class="titulo">Formação e qualificações</h2>
 
-<!-- FORMAÇÃO -->
-<section id="formacao">
-    <h2 class="titulo">Formação e qualificações</h2>
+        <div class="cartoes">
 
-    <div class="cartoes">
+            <div class="card">
+                <h3>Ensino Médio Técnico Integrado</h3>
+                <p>
+                    Formação escolar com conhecimentos técnicos
+                    e desenvolvimento de habilidades profissionais.
+                </p>
+            </div>
 
-        <div class="card">
-            <h3>Ensino Médio Técnico Integrado</h3>
-            <p>
-                Formação escolar com conhecimentos técnicos
-                e desenvolvimento de habilidades profissionais.
-            </p>
+            <div class="card">
+                <h3>Informática Básica</h3>
+                <p>
+                    Certificado de conclusão do curso de
+                    Informática Básica pela Microlins.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Certificado de Dropshipping</h3>
+                <p>
+                    Formação complementar e desenvolvimento
+                    de novos conhecimentos sobre o mercado de trabalho.
+                </p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Informática Básica</h3>
-            <p>
-                Certificado de conclusão do curso de
-                Informática Básica pela Microlins.
-            </p>
+    </section>
+
+    <!-- EXPERIÊNCIAS -->
+    <section id="experiencias">
+
+        <h2 class="titulo">Experiências acadêmicas</h2>
+
+        <div class="cartoes">
+
+            <div class="card">
+                <h3>PIBIC-EM | UFRB</h3>
+                <p>
+                    Participação no Programa Institucional de Bolsas
+                    de Iniciação Científica para o Ensino Médio,
+                    vinculado à Universidade Federal do Recôncavo da Bahia.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Juventude-dev</h3>
+                <p>
+                    Participação em projeto voltado ao aprendizado,
+                    desenvolvimento e construção de novas experiências.
+                </p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>Certificado de Dropshopping</h3>
-            <p>
-                Formação complementar e desenvolvimento
-                de novos conhecimentos dobre o mercado de trabalho.
-            </p>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="projetos" id="projetos">
+
+        <h2 class="titulo">Projetos e atividades</h2>
+
+        <div class="carrossel">
+
+            <button class="seta anterior"
+                    onclick="mudarFoto(-1)"
+                    aria-label="Foto anterior">
+                &#10094;
+            </button>
+
+            <div class="carrossel-imagens">
+
+                <img src="foto01.png"
+                     class="foto ativa"
+                     alt="Projeto 1">
+
+                <img src="foto02.png"
+                     class="foto"
+                     alt="Projeto 2">
+
+                <img src="foto03.png"
+                     class="foto"
+                     alt="Projeto 3">
+
+                <img src="foto04.png"
+                     class="foto"
+                     alt="Projeto 4">
+
+                <img src="foto05.png"
+                     class="foto"
+                     alt="Projeto 5">
+
+            </div>
+
+            <button class="seta proxima"
+                    onclick="mudarFoto(1)"
+                    aria-label="Próxima foto">
+                &#10095;
+            </button>
+
         </div>
 
-    </div>
-</section>
+        <div class="indicadores">
 
-<!-- EXPERIÊNCIAS -->
-<section>
-    <h2 class="titulo">Experiências acadêmicas</h2>
+            <span class="ponto ativo" onclick="irParaFoto(0)"></span>
+            <span class="ponto" onclick="irParaFoto(1)"></span>
+            <span class="ponto" onclick="irParaFoto(2)"></span>
+            <span class="ponto" onclick="irParaFoto(3)"></span>
+            <span class="ponto" onclick="irParaFoto(4)"></span>
 
-    <div class="cartoes">
-
-        <div class="card">
-            <h3>PIBIC-EM | UFRB</h3>
-            <p>
-                Participação no Programa Institucional de Bolsas
-                de Iniciação Científica para o Ensino Médio,
-                vinculado à Universidade Federal do Recôncavo da Bahia.
-            </p>
         </div>
 
-        <div class="card">
-            <h3>Juventude-dev</h3>
-            <p>
-                Participação em projeto voltado ao aprendizado,
-                desenvolvimento e construção de novas experiências.
-            </p>
-        </div>
+    </section>
 
-    </div>
-</section>
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
 
-<!-- PROJETOS -->
-<section class="projetos" id="projetos">
-    <h2 class="titulo">Projetos e atividades</h2>
+        <h2 class="titulo">Entre em contato</h2>
 
-    <div class="cartoes">
+        <p>
+            Obrigada por visitar meu portfólio!
+            Estou aberta a novas oportunidades de aprendizado,
+            experiências e desenvolvimento profissional.
+        </p>
 
-        <div class="card">
-            <h3>Projetos de pesquisa</h3>
-            <p>
-                Participação em atividades acadêmicas,
-                pesquisa e construção de conhecimentos.
-            </p>
-        </div>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mabelbarbosa205%40gmail.com"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="botao">
+            Enviar e-mail
+        </a>
 
-        <div class="card">
-            <h3>Oficinas e eventos</h3>
-            <p>
-                Participação no planejamento, organização
-                e desenvolvimento de atividades educativas.
-            </p>
-        </div>
+    </section>
 
-        <div class="card">
-            <h3>Projetos escolares</h3>
-            <p>
-                Desenvolvimento de trabalhos em equipe,
-                apresentações e projetos na área de Administração.
-            </p>
-        </div>
+    <!-- RODAPÉ -->
+    <footer>
 
-    </div>
-</section>
+        <p>© 2026 Mabelli Barbosa | Portfólio Pessoal</p>
 
-<!-- CONTATO -->
-<section class="contato" id="contato">
-    <h2 class="titulo">Entre em contato</h2>
+        <p>Desenvolvimento e aprendizagem contínua.</p>
 
-    <p>
-        Obrigada por visitar meu portfólio!
-        Estou aberta a novas oportunidades de aprendizado,
-        experiências e desenvolvimento profissional.
-    </p>
+    </footer>
 
-    <a href="mabelbarbosa205@gmail.com" class="botao">
-        Enviar e-mail
-    </a>
-</section>
+    <!-- JAVASCRIPT DO CARROSSEL -->
+    <script>
 
-<footer>
-    <p>© 2026 Mabelli Barbosa | Portfólio Pessoal</p>
-    <p>Desenvolvimento e aprendizagem contínua.</p>
-</footer>
+        let fotoAtual = 0;
+
+        const fotos = document.querySelectorAll(".foto");
+        const pontos = document.querySelectorAll(".ponto");
+
+        function mostrarFoto(indice) {
+
+            fotos[fotoAtual].classList.remove("ativa");
+            pontos[fotoAtual].classList.remove("ativo");
+
+            fotoAtual = (indice + fotos.length) % fotos.length;
+
+            fotos[fotoAtual].classList.add("ativa");
+            pontos[fotoAtual].classList.add("ativo");
+
+        }
+
+        function mudarFoto(direcao) {
+            mostrarFoto(fotoAtual + direcao);
+        }
+
+        function irParaFoto(indice) {
+            mostrarFoto(indice);
+        }
+
+    </script>
 
 </body>
 </html>
